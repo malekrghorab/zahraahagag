@@ -1,33 +1,108 @@
-<html>
-<head><title>Learn English With Confidence</title></head>
-<body style="background:rgb(248,249,251); font-family: sans-serif; margin: 20px;">
-<h1 style="color:rgb(30,58,138);">LEARN ENGLISH</h1>
-<p style="font-size:24px; color:rgb(100,100,100);">Speak. Read. Write. Succeed.</p>
-<hr>
-<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" width="500" style="border-radius:15px;">
-<br><br>
-<div style="background:rgb(30,58,138); padding:20px; border-radius:15px; margin:10px 0;">✨ ZAHRAA HAGAG- PROFESSIONAL & PATIENT ✨</div>
-<p style="font-size:20px; color:rgb(50,50,50);">Learn English with a teacher who truly cares about your success. From beginner to advanced.</p>
-<br><br>
-<h1>What You Will Learn:</h1>
-<div style="background:rgb(255,251,235); padding:20px; border-radius:15px; margin:10px 0;">📚  Speaking & Conversation - Speak fluently and confidently</div>
-<div style="background:rgb(235,245,255); padding:20px; border-radius:15px; margin:10px 0;">✍️  Grammar Made Easy - No more confusion!</div>
-<div style="background:rgb(235,255,240); padding:20px; border-radius:15px; margin:10px 0;">📖  Reading & Writing - School, work, and exams</div>
-<div style="background:rgb(255,240,245); padding:20px; border-radius:15px; margin:10px 0;">🎤  Pronunciation - Sound like a native speaker</div>
-<br><br>
-<hr>
-<h1 style="color:rgb(30,58,138);">Why Choose Us?</h1>
-<img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=800" width="400" style="border-radius:15px;">
-<p style="font-size:20px; color:black;">✅  Private & Group Lessons</p>
-<p style="font-size:20px; color:black;">✅  In-Person</p>
-<p style="font-size:20px; color:black;">✅  For Kids & Teens, up to Grade 9! </p>
-<p style="font-size:20px; color:black;">✅  Exam Preparation - IELTS, TOEFL, School Exams</p>
-<br><br>
-<hr>
-<h1 style="color:rgb(220,38,38);">START TODAY!</h1>
-<br><br>
-<br><br>
-<p style="font-size:20px; color:rgb(30,58,138);">Call / WhatsApp: 01202089884</p>
-<a href="#" style="font-size:20px;">https://wa.me/201202089884</a><br>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn English With Confidence - تعلم الإنجليزية</title>
+<style>
+  body { background: rgb(248,249,251); font-family: sans-serif; margin: 20px; text-align: center; }
+  .lang-btn { padding: 20px 40px; font-size: 28px; border: none; border-radius: 50px; cursor: pointer; margin: 15px; color: white; font-weight: bold; }
+  .btn-en { background: rgb(30,58,138); }
+  .btn-ar { background: rgb(220,38,38); }
+  .box { padding: 20px; border-radius: 15px; margin: 10px 0; text-align: left; }
+  .back-btn { background: #eee; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; margin-bottom: 20px; }
+  img { max-width: 100%; height: auto; }
+</style>
+</head>
+<body>
+
+<!-- ============ LANGUAGE PICKER ============ -->
+<div id="picker">
+  <h1 style="color:rgb(30,58,138); font-size: 45px;">Welcome / أهلاً بيك</h1>
+  <p style="font-size:22px; color:rgb(100,100,100);">Choose your language / اختار لغتك</p>
+  <br>
+  <button class="lang-btn btn-en" onclick="showLang('en')">English</button>
+  <button class="lang-btn btn-ar" onclick="showLang('ar')">العربية</button>
+  <br><br>
+  <img src="./book.png" width="400" style="border-radius:15px;">
+</div>
+
+<!-- ============ ENGLISH VERSION ============ -->
+<div id="en" style="display:none;">
+  <button class="back-btn" onclick="showLang('picker')">← Back / رجوع</button>
+  <h1 style="color:rgb(30,58,138);">LEARN ENGLISH</h1>
+  <p style="font-size:24px; color:rgb(100,100,100);">Speak. Read. Write. Succeed.</p>
+  <hr>
+  <img src="./book.png" width="500" style="border-radius:15px;">
+  <br><br>
+  <div style="background:rgb(30,58,138); color:white; padding:20px; border-radius:15px; margin:10px 0; font-size:20px; font-weight:bold;">✨ ZAHRAA HAGAG - PROFESSIONAL & PATIENT ✨</div>
+  <p style="font-size:20px; color:rgb(50,50,50);">Learn English with a teacher who truly cares about your success. From beginner to advanced.</p>
+  <br>
+  <h1>What You Will Learn:</h1>
+  <div class="box" style="background:rgb(255,251,235);">📚 Speaking & Conversation - Speak fluently and confidently</div>
+  <div class="box" style="background:rgb(235,245,255);">✍️ Grammar Made Easy - No more confusion!</div>
+  <div class="box" style="background:rgb(235,255,240);">📖 Reading & Writing - School, work, and exams</div>
+  <div class="box" style="background:rgb(255,240,245);">🎤 Pronunciation - Sound like a native speaker</div>
+  <br>
+  <hr>
+  <h1 style="color:rgb(30,58,138);">Why Choose Us?</h1>
+  <img src="./idk.png" width="400" style="border-radius:15px;">
+  <p style="font-size:20px;">✅ Private & Group Lessons</p>
+  <p style="font-size:20px;">✅ In-Person</p>
+  <p style="font-size:20px;">✅ For Kids & Teens, up to Grade 9!</p>
+  <p style="font-size:20px;">✅ Exam Preparation</p>
+  <br>
+  <hr>
+  <h1 style="color:rgb(220,38,38);">START TODAY!</h1>
+  <br>
+  <p style="font-size:20px; color:rgb(30,58,138); font-weight:bold;">Call / WhatsApp: 01202089884</p>
+  <a href="https://wa.me/201202089884" style="font-size:20px; background:rgb(37,211,102); color:white; padding:15px 25px; border-radius:50px; text-decoration:none; display:inline-block;">Chat on WhatsApp</a>
+</div>
+
+<!-- ============ ARABIC VERSION ============ -->
+<div id="ar" style="display:none; direction:rtl; text-align:center;">
+  <button class="back-btn" onclick="showLang('picker')">← رجوع / Back</button>
+  <h1 style="color:rgb(30,58,138);">اتعلم إنجليزي</h1>
+  <p style="font-size:24px; color:rgb(100,100,100);">اتكلم. اقرأ. اكتب. انجح.</p>
+  <hr>
+  <img src="./book.png" width="500" style="border-radius:15px;">
+  <br><br>
+  <div style="background:rgb(30,58,138); color:white; padding:20px; border-radius:15px; margin:10px 0; font-size:22px; font-weight:bold;">✨ زهراء حجاج - محترفة وصبورة ✨</div>
+  <p style="font-size:20px; color:rgb(50,50,50);">اتعلم إنجليزي مع مُعلمة بتهتم بجد بنجاحك. من المبتدئ للمتقدم.</p>
+  <br>
+  <h1>هتتعلم إيه؟</h1>
+  <div class="box" style="background:rgb(255,251,235); text-align:right;">📚 المحادثة والتحدث - اتكلم بطلاقة وثقة</div>
+  <div class="box" style="background:rgb(235,245,255); text-align:right;">✍️ الجرامر بقى سهل - من غير أي لخبطة!</div>
+  <div class="box" style="background:rgb(235,255,240); text-align:right;">📖 القراءة والكتابة - للمدرسة والامتحانات</div>
+  <div class="box" style="background:rgb(255,240,245); text-align:right;">🎤 النطق - اتكلم زي أهل اللغة</div>
+  <br>
+  <hr>
+  <h1 style="color:rgb(30,58,138);">ليه تختارنا؟</h1>
+  <img src="./idk.png" width="400" style="border-radius:15px;">
+  <p style="font-size:20px;">✅ دروس خاصة ومجموعات</p>
+  <p style="font-size:20px;">✅ حضور شخصي</p>
+  <p style="font-size:20px;">✅ للأطفال والمراهقين، لحد الصف التاسع!</p>
+  <p style="font-size:20px;">✅ تحضير للامتحانات</p>
+  <br>
+  <hr>
+  <h1 style="color:rgb(220,38,38);">ابدأ النهاردة!</h1>
+  <br>
+  <p style="font-size:20px; color:rgb(30,58,138); font-weight:bold;">اتصل / واتساب: 01202089884</p>
+  <a href="https://wa.me/201202089884" style="font-size:20px; background:rgb(37,211,102); color:white; padding:15px 25px; border-radius:50px; text-decoration:none; display:inline-block;">كلمينا على الواتساب</a>
+</div>
+
+<script>
+function showLang(lang) {
+  document.getElementById('picker').style.display = 'none';
+  document.getElementById('en').style.display = 'none';
+  document.getElementById('ar').style.display = 'none';
+  if (lang === 'picker') {
+    document.getElementById('picker').style.display = 'block';
+  } else {
+    document.getElementById(lang).style.display = 'block';
+  }
+  window.scrollTo(0,0);
+}
+</script>
+
 </body>
 </html>
